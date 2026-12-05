@@ -6,19 +6,19 @@
 class Uloop < Formula
   desc "Let AI drive Unity, from Editor to Play Mode"
   homepage "https://github.com/hatayama/unity-cli-loop"
-  version "3.20.0"
+  version "3.20.1"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/hatayama/unity-cli-loop/releases/download/dispatcher-v3.20.0/uloop-dispatcher-darwin-arm64.tar.gz"
-      sha256 "874c68de771c5a399d78a38da21efb1b62e6a3941c52887fbaa67039e979a4bd"
+      url "https://github.com/hatayama/unity-cli-loop/releases/download/dispatcher-v3.20.1/uloop-dispatcher-darwin-arm64.tar.gz"
+      sha256 "8abf603968aa3eec5546529ec830e809db7b76cc0a29cf59dfe59ab08a245ef2"
     end
     on_intel do
-      url "https://github.com/hatayama/unity-cli-loop/releases/download/dispatcher-v3.20.0/uloop-dispatcher-darwin-amd64.tar.gz"
-      sha256 "d8487505b2b07ce1beaec01b7230e4e5154d301dcb1fb8d0fd775fedfbcdb63f"
+      url "https://github.com/hatayama/unity-cli-loop/releases/download/dispatcher-v3.20.1/uloop-dispatcher-darwin-amd64.tar.gz"
+      sha256 "20a845e239ed5d5c0c8d06622a3b505ad405cf183ac92a5fd1b02bb06b11e61d"
     end
   end
 
